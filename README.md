@@ -333,9 +333,3 @@ Mean imputation is generally useful for approximately symmetric numerical data, 
 However, filling missing values does not guarantee that the original data distribution or statistical relationships will be preserved.
 
 The key takeaway is that **data imputation should be treated as an important statistical decision, not just a method for replacing missing values.**
-
----
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [Mean-Median-Imputation-Using-ML](https://github.com/mani787060/Mean-Median-Imputation-Using-ML)
